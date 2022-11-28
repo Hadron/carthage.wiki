@@ -1,0 +1,1 @@
+This page captures any blog posts about Carthage.
